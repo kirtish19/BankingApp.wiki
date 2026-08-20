@@ -1,8 +1,8 @@
-Problem Statement
+# Problem Statement
 
 Azure-Powered Digital Lending and Customer Onboarding Platform for a Retail Bank
 
-1. Background
+# Background
 
 The banking industry is undergoing rapid digital transformation, with customers expecting seamless, secure, and real-time banking experiences. Traditional customer onboarding and loan processing systems are often fragmented across multiple applications, resulting in delayed approvals, inconsistent customer experiences, limited visibility, and increased operational costs.
 
@@ -12,7 +12,7 @@ The solution must be technology-agnostic at the application layer so that develo
 
 ---
 
-Business Problem
+# Business Problem
 
 The bank currently faces the following challenges:
 
@@ -36,7 +36,7 @@ The bank requires a unified digital platform that provides a faster, more secure
 
 ---
 
-Project Goal
+# Project Goal
 
 Design and develop a Cloud-Native Banking Platform that enables:
 
@@ -60,11 +60,11 @@ The solution must utilize Microsoft Azure services and modern application develo
 
 ---
 
-Business Objectives
+# Business Objectives
 
 The proposed system should achieve the following objectives:
 
-Customer Experience
+## Customer Experience
 
 · Reduce onboarding time from days to minutes.
 
@@ -72,7 +72,7 @@ Customer Experience
 
 · Offer real-time status tracking.
 
-Operational Efficiency
+## Operational Efficiency
 
 · Minimize manual processing.
 
@@ -80,13 +80,13 @@ Operational Efficiency
 
 · Reduce operational costs.
 
-Scalability
+## Scalability
 
 · Support thousands of concurrent users.
 
 · Handle peak application volumes without degradation.
 
-Security
+## Security
 
 · Protect sensitive customer and financial information.
 
@@ -94,7 +94,7 @@ Security
 
 · Maintain complete audit trails.
 
-Availability
+## Availability
 
 · Ensure high availability and fault tolerance.
 
@@ -102,9 +102,9 @@ Availability
 
 ---
 
-Functional Requirements
+# Functional Requirements
 
-Module 1: Customer Registration and Onboarding
+## Module 1: Customer Registration and Onboarding
 
 Customers should be able to:
 
@@ -118,7 +118,7 @@ Customers should be able to:
 
 · Track onboarding status.
 
-Sample Customer Information
+### Sample Customer Information
 
 · Customer ID
 
@@ -140,7 +140,7 @@ Sample Customer Information
 
 ---
 
-Module 2: Loan Application Management
+## Module 2: Loan Application Management
 
 Customers should be able to:
 
@@ -182,7 +182,7 @@ Loan Details
 
 ---
 
-Module 3: Credit Assessment Workflow
+## Module 3: Credit Assessment Workflow
 
 The platform should:
 
@@ -204,7 +204,7 @@ Business rules can be configurable.
 
 ---
 
-Module 4: Document Management
+## Module 4: Document Management
 
 The system should support:
 
@@ -230,7 +230,7 @@ Examples:
 
 ---
 
-Module 5: Approval Workflow
+## Module 5: Approval Workflow
 
 Workflow should include multiple stages:
 
@@ -258,7 +258,7 @@ Authorized bank employees should be able to:
 
 ---
 
-Module 6: Notifications
+## Module 6: Notifications
 
 The platform should send:
 
@@ -280,9 +280,9 @@ Channels:
 
 · Push Notifications ---
 
-Module 7: Dashboard and Reporting
+## Module 7: Dashboard and Reporting
 
-Customer Dashboard
+### Customer Dashboard
 
 · Profile Summary
 
@@ -292,7 +292,7 @@ Customer Dashboard
 
 · Notifications
 
-Operations Dashboard
+### Operations Dashboard
 
 · Applications Received
 
@@ -304,7 +304,7 @@ Operations Dashboard
 
 · Processing Times
 
-Executive Dashboard
+### Executive Dashboard
 
 · Monthly Loan Volumes
 
@@ -316,9 +316,9 @@ Executive Dashboard
 
 ---
 
-Non-Functional Requirements
+# Non-Functional Requirements
 
-Performance
+## Performance
 
 · Response time < 3 seconds for common operations.
 
@@ -326,7 +326,7 @@ Performance
 
 · Handle high transaction volumes.
 
-Security
+## Security
 
 · Authentication and Authorization.
 
@@ -336,7 +336,7 @@ Security
 
 · Audit logging.
 
-Reliability
+## Reliability
 
 · High availability design.
 
@@ -344,13 +344,13 @@ Reliability
 
 · Automated backup strategy.
 
-Scalability
+## Scalability
 
 · Horizontal scaling.
 
 · Elastic resource provisioning.
 
-Maintainability
+## Maintainability
 
 · Modular architecture.
 
@@ -358,7 +358,7 @@ Maintainability
 
 · Automated CI/CD deployment.
 
-Observability
+## Observability
 
 · Centralized logging.
 
@@ -368,11 +368,11 @@ Observability
 
 ---
 
-Suggested Azure Services
+# Suggested Azure Services
 
 Participants may choose appropriate Azure services from the following categories.
 
-Compute
+## Compute
 
 · Azure App Service
 
@@ -382,7 +382,7 @@ Compute
 
 · Azure Functions
 
-Data
+## Data
 
 · Azure SQL Database
 
@@ -390,7 +390,7 @@ Data
 
 · Azure Storage Account
 
-Integration
+## Integration
 
 · Azure Service Bus
 
@@ -398,7 +398,7 @@ Integration
 
 · Azure Logic Apps
 
-Security
+## Security
 
 · Microsoft Entra ID (Azure AD)
 
@@ -406,7 +406,7 @@ Security
 
 · Managed Identity
 
-Monitoring
+## Monitoring
 
 · Azure Monitor
 
@@ -414,7 +414,7 @@ Monitoring
 
 · Log Analytics
 
-DevOps (Options)
+## DevOps (Options)
 
 · Azure DevOps
 
@@ -424,9 +424,9 @@ DevOps (Options)
 
 ---
 
-Suggested Architecture Expectations
+# Suggested Architecture Expectations
 
-Participants should demonstrate:
+## Participants should demonstrate:
 
 · Layered or Microservices Architecture
 
