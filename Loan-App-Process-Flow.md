@@ -1,1 +1,1 @@
-![alt](https://github.com/kirtish19/BankingApp/blob/master/Documents/LoanManagementArchitecture-22082026.png)
+![alt](https://github.com/kirtish19/BankingApp/blob/master/Documents/LoanAppProcessWorkflow-22082026.png)
