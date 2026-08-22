@@ -1,1 +1,1 @@
-![alt](https://github.com/kirtish19/BankingApp/blob/master/Documents/LoanAppProcessWorkflow-22082026.png)
+<img src="https://github.com/kirtish19/BankingApp/blob/master/Documents/LoanAppProcessWorkflow-22082026.png" width="200%">
