@@ -1,0 +1,1 @@
+![alt](https://github.com/kirtish19/BankingApp/blob/master/Documents/CustomerRegister/CustomerRegisterFlow.png)
